@@ -4,6 +4,8 @@
 
 package inclass.three.project_khushpatel;
 
+import static java.lang.System.console;
+
 /**
  *
  * @author patel
@@ -12,5 +14,11 @@ public class Project_KhushPatel {
 
     public static void main(String[] args) {
         System.out.println("Hello World!");
+        
+
+    }
+    
+    public double add(double x, double y){
+        return x+y;
     }
 }
