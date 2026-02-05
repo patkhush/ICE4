@@ -17,8 +17,13 @@ public class Project_KhushPatel {
         
 
     }
-    
+    //add
     public double add(double x, double y){
         return x+y;
+    }
+    
+    //subtractr
+    public double sub(double x, double y){
+        return x-y;
     }
 }
